@@ -10,3 +10,6 @@ Muestra un mensaje motivacional personalizado.
 ## Instalación
 1. Descargar `PrimeraAppAndroid.apk`
 2. Instalar en el dispositivo
+
+## Repositorio
+Repositorio público del proyecto: https://github.com/JULIAN04301969/PrimeraAppAndroid
