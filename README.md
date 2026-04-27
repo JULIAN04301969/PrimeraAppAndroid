@@ -13,3 +13,20 @@ Muestra un mensaje motivacional personalizado.
 
 ## Repositorio
 Repositorio público del proyecto: https://github.com/JULIAN04301969/PrimeraAppAndroid
+
+## Estructura del Proyecto
+
+├── app/
+│   ├── src/
+│   │   └── main/
+│   │       ├── java/com/ejemplo/primeraapp/
+│   │       │   └── MainActivity.kt
+│   │       └── res/
+│   │           ├── layout/activity_main.xml
+│   │           └── values/strings.xml
+│   └── build.gradle.kts
+├── build.gradle.kts
+├── settings.gradle.kts
+├── gradle.properties
+├── README.md
+└── .gitignore
