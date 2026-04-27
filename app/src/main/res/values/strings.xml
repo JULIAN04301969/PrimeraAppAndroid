@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">PrimeraAppAndroid</string>
+    <string name="mensaje_bienvenida">
+        Hola Mundo, esta es mi primera app en Android.
+        Soy JULIAN OCAMPO y estoy aplicando las siguientes máximas en mi vida:
+        VOY A HACER EL RESTO DE MI VIDA LO MEJOR DE MI VIDA y
+        APRENDER A DESAPRENDER PARA VOLVER A APRENDER,
+        EXITOS Y BENDICIONES
+    </string>
+</resources>
