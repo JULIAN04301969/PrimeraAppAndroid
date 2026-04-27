@@ -17,5 +17,6 @@ class MainActivity : AppCompatActivity() {
         setContentView(R.layout.activity_main)
 
         // La lógica de interfaz se define en el layout; no se requiere código adicional.
+        // Aporte de jocampo: se confirma que el layout se carga correctamente
     }
 }
